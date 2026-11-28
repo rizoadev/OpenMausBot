@@ -1,10 +1,10 @@
 {
-  "appId": "com.openmausbot.app",
-  "appName": "OpenMausBot",
+  "appId": "com.openmausbot.maus",
+  "appName": "Maus IKAMAI",
   "webDir": "dist",
   "server": {
     "androidScheme": "https",
-    "hostname": "100.68.21.37",
+    "hostname": "maus.ikamai.com",
     "cleartext": false
   },
   "plugins": {
